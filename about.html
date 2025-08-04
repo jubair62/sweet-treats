@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Sweet Treats Bakery</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        .about-section {
+            padding: 4rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .about-text {
+            padding: 2rem;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .about-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .story-section {
+            margin-top: 4rem;
+            text-align: center;
+        }
+
+        .values {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .value-item {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .value-item h3 {
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>Sweet Treats</h1>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="about.html" class="active">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="about-section">
+            <h2>Our Story</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>A Sweet Beginning</h3>
+                    <p>Sweet Treats Bakery was founded in 2010 with a simple mission: to create delicious, homemade baked goods that bring joy to our customers. What started as a small home-based business has grown into a beloved local bakery.</p>
+                    <p>Our founder, Sarah Johnson, learned the art of baking from her grandmother. She combined traditional recipes with modern techniques to create our signature treats that customers love.</p>
+                </div>
+                <img src="https://source.unsplash.com/800x600/?bakery" alt="Our Bakery" class="about-image">
+            </div>
+
+            <div class="story-section">
+                <h2>Our Values</h2>
+                <div class="values">
+                    <div class="value-item">
+                        <h3>Quality Ingredients</h3>
+                        <p>We use only the finest, freshest ingredients in all our baked goods.</p>
+                    </div>
+                    <div class="value-item">
+                        <h3>Homemade Goodness</h3>
+                        <p>Everything is made from scratch, with love and attention to detail.</p>
+                    </div>
+                    <div class="value-item">
+                        <h3>Community Focus</h3>
+                        <p>We're proud to be part of our local community and support local events.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>Sweet Treats Bakery</h3>
+                <p>123 Bakery Street</p>
+                <p>City, State 12345</p>
+                <p>Phone: (555) 123-4567</p>
+            </div>
+            <div class="footer-hours">
+                <h3>Hours</h3>
+                <p>Monday - Friday: 7am - 7pm</p>
+                <p>Saturday: 8am - 6pm</p>
+                <p>Sunday: 9am - 4pm</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Sweet Treats Bakery. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html> 
